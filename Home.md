@@ -2,4 +2,4 @@
 
 Hola Pagina de Ejemplo
 
-Vaya directo [aqui]()
+Vaya directo [aqui](https://github.com/luisfredes0/avengers/wiki/Nueva-Pagina)
