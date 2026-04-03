@@ -1,1 +1,1 @@
-Nueva Pagina
+[text](url)Nueva Pagina
